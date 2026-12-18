@@ -1,1 +1,1 @@
-wss://advanced-sauce-gst-leonard.trycloudflare.com
+wss://fig-commerce-counts-pastor.trycloudflare.com
